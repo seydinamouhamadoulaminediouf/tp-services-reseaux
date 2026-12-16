@@ -13,6 +13,7 @@ Domaine : glsi.lan. Réseau du TP : 192.168.56.0/24.
 - scripts/provision.sh : crée ou met à jour utilisateurs, groupes, comptes Samba, dossiers
 - scripts/windows/ : setup-direction.ps1 et reset-direction.ps1
 - tests/run-tests.sh : tests automatisés, à lancer depuis cli-linux
+- docs/ : rapport PDF et captures d'écran
 
 ## Utilisation
 1. Sur srv : sudo scripts/provision.sh
