@@ -20,3 +20,7 @@ Domaine : glsi.lan. Réseau du TP : 192.168.56.0/24.
 3. Sur cli-linux : tests/run-tests.sh
 
 Aucun mot de passe n'est stocké dans ce dépôt : ils sont saisis à l'exécution.
+
+## Rapport
+- Rapport PDF : [docs/Rapport_TP_synthese_SMARTTECH.pdf](docs/Rapport_TP_synthese_SMARTTECH.pdf)
+- Captures d'écran : dossier [docs/captures/](docs/captures/)
